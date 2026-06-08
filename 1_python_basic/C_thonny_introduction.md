@@ -107,14 +107,11 @@ print("Result:", total)
 - Upgrade bundled Python version to 3.14. This means the Windows installer now requires at least Window 10 and macOS installer requires at least Catalina (10.15)
 - Uninstall Thonny 4 before installing Thonny 5
 - Windows package: 
-  - Intel: thonny-5.0.0-x64.exe [download](files/installation/thonny-5.0.0-x64.exe)
-  - ARM: thonny-5.0.0-arm64.exe [download](files/installation/thonny-5.0.0-arm64.exe)
+  - Intel: thonny-5.0.0-x64.exe [download](https://github.com/mingfujacky/Lecture-Python/blob/main/files/installation/thonny-5.0.0-x64.exe)
+  - ARM: thonny-5.0.0-arm64.exe [download](https://github.com/mingfujacky/Lecture-Python/blob/main/files/installation/thonny-5.0.0-arm64.exe)
 - Mac package: 
-  - Intel: thonny-5.0.0-x64.pkg [download](files/installation/thonny-5.0.0-x64.pkg)
-  - Apple: thonny-5.0.0-arm64.pkg [download](files/installation/thonny-5.0.0-arm64.pkg)
+  - Intel: thonny-5.0.0-x64.pkg [download](https://github.com/mingfujacky/Lecture-Python/blob/main/files/installation/thonny-5.0.0-x64.pkg)
+  - Apple: thonny-5.0.0-arm64.pkg [download](https://github.com/mingfujacky/Lecture-Python/blob/main/files/installation/thonny-5.0.0-arm64.pkg)
 # Thonny 4.1.7
-- Windows: thonny-4.1.7.exe [download](files/installation/thonny-4.1.7.exe)
-- Mac:     thonny-4.1.7.pkg [download](../files/installation/thonny-4.1.7.pkg)
-
-
-[Click here to download the Python script](https://raw.githubusercontent.com/username/repository/main/src/assignment1.py)
+- Windows: thonny-4.1.7.exe [download](https://github.com/mingfujacky/Lecture-Python/blob/main/files/installation/thonny-4.1.7.exe)
+- Mac:     thonny-4.1.7.pkg [download](https://github.com/mingfujacky/Lecture-Python/blob/main/files/installation/thonny-4.1.7.pkg)
