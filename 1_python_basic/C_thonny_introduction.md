@@ -47,7 +47,7 @@ style: |
 # 安裝 Thonny
 1. 開啟瀏覽器，搜尋 `thonny` 或造訪 [thonny.org](https://thonny.org)  
 2. 根據作業系統選擇下載（Windows / macOS）  
-3. 安裝最新版本（建議 v4.1.7 或更新）  
+3. 安裝最新版本（建議 v5.0.0 或更新）  
 4. 完成後點選 Thonny 圖示啟動程式  
 5. 鍵入並執行以下指令：
    ```python
@@ -101,3 +101,20 @@ print("Result:", total)
 
 ### Coding-style IDE，以整個.py檔為執行單位，軟體工程師愛用
 - 副檔名為 .py
+
+# Thonny 5.0.0 (2026-04-25) 
+- [Release Notes](https://github.com/thonny/thonny/releases/tag/v5.0.0) 
+- Upgrade bundled Python version to 3.14. This means the Windows installer now requires at least Window 10 and macOS installer requires at least Catalina (10.15)
+- Uninstall Thonny 4 before installing Thonny 5
+- Windows package: 
+  - Intel: thonny-5.0.0-x64.exe [download](files/installation/thonny-5.0.0-x64.exe)
+  - ARM: thonny-5.0.0-arm64.exe [download](files/installation/thonny-5.0.0-arm64.exe)
+- Mac package: 
+  - Intel: thonny-5.0.0-x64.pkg [download](files/installation/thonny-5.0.0-x64.pkg)
+  - Apple: thonny-5.0.0-arm64.pkg [download](files/installation/thonny-5.0.0-arm64.pkg)
+# Thonny 4.1.7
+- Windows: thonny-4.1.7.exe [download](files/installation/thonny-4.1.7.exe)
+- Mac:     thonny-4.1.7.pkg [download](../files/installation/thonny-4.1.7.pkg)
+
+
+[Click here to download the Python script](https://raw.githubusercontent.com/username/repository/main/src/assignment1.py)
