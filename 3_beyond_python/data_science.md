@@ -48,7 +48,12 @@ style: |
 ![bg right:65% w:500 Data Hierarchy](https://ecampusontario.pressbooks.pub/app/uploads/sites/2109/2021/11/data_hierarchy-1.png)
 
 # 資料量單位
-![bg right:65% w:500 Data Units](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyJ3RkSNsT0CivAMv4HzQIi7cEAoO8PaUyEw&s)
+| Unit| Full Name | Exact Bytes | Approximate Bytes | Example |
+| --- | --- | --- | --- | --- |
+| KB | Kilobyte | $2^{10}$ | $10^3$ | The size of this file is about 238 KB. |
+| MB | Megabyte | $2^{20}$| $10^6$ | The size of this image is about 3.6 MB. |
+| GB | Gigabyte | $2^{30}$| $10^9$ | The capacity of this DVD is 4.7 GB. |
+| TB | Terabyte | $2^{40}$ | $10^{12}$ | This high-capacity disk can store 20 TB of data. |
 
 # 字元編碼：ASCII
 ASCII: American Standard Code for Information Interchange
